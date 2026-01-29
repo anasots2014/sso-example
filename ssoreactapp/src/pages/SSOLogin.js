@@ -48,7 +48,7 @@ const SSOLogin = () => {
 
       // Step 3: Get user information
       authService.storeAuth(tokenResponse.accessToken, null);
-      const userInfo = await authService.getUserInfo();
+      const userInfo = await authService.getUserInfo(); 
       console.log('User info retrieved:', userInfo);
 
       // Step 4: Store everything
