@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 
-const MVC_CALLBACK = process.env.REACT_APP_MVC_CALLBACK || 'http://localhost:7294/Account/Callback';
+const MVC_CALLBACK = process.env.REACT_APP_MVC_CALLBACK || 'https://localhost:7294/Account/Callback';
 
 /**
  * OAuth Callback Page
@@ -11,7 +11,7 @@ const Callback = () => {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const [status, setStatus] = useState('Processing SSO request.. .');
-
+   alert('hiii')
   useEffect(() => {
     handleCallback();
     // eslint-disable-next-line react-hooks/exhaustive-deps

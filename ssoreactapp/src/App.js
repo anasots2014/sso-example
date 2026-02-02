@@ -2,8 +2,11 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
 import SSOLogin from './pages/SSOLogin';
+import SSOCallback from './pages/SSOCallback'; 
+import Unauthorized from './pages/Unauthorized';
 import Dashboard from './pages/Dashboard';
 import Login from './pages/Login';
+import Callback from './pages/Callback';
 import ProtectedRoute from './components/ProtectedRoute';
 import './App.css';
 
@@ -15,6 +18,9 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
           <Route path="/sso-login" element={<SSOLogin />} />
+          <Route path="/callback" element={<Callback />} />
+           <Route path="/sso-callback" element={<SSOCallback />} />
+          <Route path="/unauthorized" element={<Unauthorized />} />
           <Route
             path="/dashboard"
             element={

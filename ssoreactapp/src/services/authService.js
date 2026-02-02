@@ -23,7 +23,18 @@ const authService = {
       throw error.response?.data || { error: 'Login failed' };
     }
   },
-
+  
+  async verifyToken(token) {
+    try {
+      const response = await api.post('/auth/verify-token', {
+        token: token,
+      });
+      return response.data.valid === true;
+    } catch (error) {
+      console.error('Token verification failed:', error);
+      return false;
+    }
+  },
   /**
    * Exchange authorization code for access token
    */
