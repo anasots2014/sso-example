@@ -5,6 +5,7 @@ import SSOLogin from './pages/SSOLogin';
 import SSOCallback from './pages/SSOCallback'; 
 import Unauthorized from './pages/Unauthorized';
 import Dashboard from './pages/Dashboard';
+import TokenRequest from './pages/TokenRequest';
 import Login from './pages/Login';
 import Callback from './pages/Callback';
 import ProtectedRoute from './components/ProtectedRoute';
@@ -16,6 +17,7 @@ function App() {
       <div className="App">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/token-request" element={<TokenRequest />} />
           <Route path="/login" element={<Login />} />
           <Route path="/sso-login" element={<SSOLogin />} />
           <Route path="/callback" element={<Callback />} />
